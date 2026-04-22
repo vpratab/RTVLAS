@@ -1,0 +1,16 @@
+== RTVLAS Agent Benchmark ==
+workspace: ./native
+
+RTVLAS AGENT BENCHMARK
+Host               : macOS-26.1-arm64-arm-64bit
+Machine            : arm64
+CPU Hz Assumed     : 1800000000
+
+Scenario        Frames    Elapsed ms    ms/frame         FPS     Cycles/fr  First Reject     Trust
+nominal            240       179.462      0.7478      1337.3       1345965          none     0.594
+spoofed            240         4.979      0.0207     48198.8         37345           124     0.000
+time_shift         240         5.150      0.0215     46600.8         38625           197     0.274
+infeasible_command     240         5.113      0.0213     46938.8         38347           122     0.000
+
+Artifacts          : out/benchmarks
+Note               : host benchmark only; run the same binary on target ARM hardware for deployment-grade numbers.

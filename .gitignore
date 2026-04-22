@@ -1,0 +1,4 @@
+.DS_Store
+native/target/
+native/out/
+native/cpp/build/
