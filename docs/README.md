@@ -2,6 +2,26 @@
 
 This folder is the government-facing package for `DAF26BZ01-NV008 Runtime Assured Autonomy`.
 
+## Fastest Read Path
+
+### Program manager
+
+1. [EXECUTIVE_SUMMARY.md](./EXECUTIVE_SUMMARY.md)
+2. [QUAD_CHART.md](./QUAD_CHART.md)
+3. [TOPIC_ALIGNMENT.md](./TOPIC_ALIGNMENT.md)
+
+### Technical reviewer
+
+1. [VOLUME_2_DRAFT.md](./VOLUME_2_DRAFT.md)
+2. [EVIDENCE_TRACEABILITY.md](./EVIDENCE_TRACEABILITY.md)
+3. [../native/docs/TECHNICAL_SPEC.md](../native/docs/TECHNICAL_SPEC.md)
+
+### Validation reviewer
+
+1. [../evidence/scorecard.json](../evidence/scorecard.json)
+2. [../evidence/benchmark_summary.json](../evidence/benchmark_summary.json)
+3. [REVIEWER_GUIDE.md](./REVIEWER_GUIDE.md)
+
 ## Topic Snapshot
 
 Official source: [DAF_26.BZ_R1_PH I.pdf](../reference/DAF_26.BZ_R1_PH%20I.pdf)
@@ -37,6 +57,15 @@ Current repo boundaries:
 - mitigation is research-grade and advisory, not flight-control authority
 - hardware-in-the-loop and flight validation remain future work
 
+## Package Logic
+
+This package is structured to answer four reviewer questions quickly:
+
+1. Does the topic fit? Use [TOPIC_ALIGNMENT.md](./TOPIC_ALIGNMENT.md).
+2. Is there real implementation? Use [../native/README.md](../native/README.md) and [../native/src/engine.rs](../native/src/engine.rs).
+3. Is there current evidence? Use [../evidence/](../evidence/).
+4. Is there a credible Phase I path? Use [PHASE_I_SOW.md](./PHASE_I_SOW.md) and [PHASE_I_EXECUTION_PLAN.md](./PHASE_I_EXECUTION_PLAN.md).
+
 ## Start Here
 
 1. Read [TOPIC_ALIGNMENT.md](./TOPIC_ALIGNMENT.md).
@@ -55,6 +84,7 @@ Current repo boundaries:
 
 ## Supporting Repo Documents
 
+- [EXECUTIVE_SUMMARY.md](./EXECUTIVE_SUMMARY.md)
 - [PHASE_I_SOW.md](./PHASE_I_SOW.md)
 - [REAL_UAV_INTEGRATION_ARCHITECTURE.md](./REAL_UAV_INTEGRATION_ARCHITECTURE.md)
 - [SHADOW_MODE_FLIGHT_TEST_PLAN.md](./SHADOW_MODE_FLIGHT_TEST_PLAN.md)
