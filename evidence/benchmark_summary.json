@@ -1,0 +1,52 @@
+{
+  "host": "macOS-26.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_hz_assumed": 1800000000,
+  "results": [
+    {
+      "scenario": "nominal",
+      "frames": 240,
+      "elapsed_ms": 179.36591600000003,
+      "ms_per_frame": 0.7473579833333335,
+      "fps": 1338.0468561262217,
+      "cycles_per_frame": 1345244,
+      "first_reject": "none",
+      "final_trust": 0.594,
+      "log": "evidence/nominal_agent_benchmark.log"
+    },
+    {
+      "scenario": "spoofed",
+      "frames": 240,
+      "elapsed_ms": 6.408708999999985,
+      "ms_per_frame": 0.026702954166666605,
+      "fps": 37449.04004847163,
+      "cycles_per_frame": 48065,
+      "first_reject": "124",
+      "final_trust": 0.0,
+      "log": "evidence/spoofed_agent_benchmark.log"
+    },
+    {
+      "scenario": "time_shift",
+      "frames": 240,
+      "elapsed_ms": 6.074166999999991,
+      "ms_per_frame": 0.02530902916666663,
+      "fps": 39511.59064279931,
+      "cycles_per_frame": 45556,
+      "first_reject": "197",
+      "final_trust": 0.274,
+      "log": "evidence/time_shift_agent_benchmark.log"
+    },
+    {
+      "scenario": "infeasible_command",
+      "frames": 240,
+      "elapsed_ms": 5.486249999999998,
+      "ms_per_frame": 0.022859374999999994,
+      "fps": 43745.72795625428,
+      "cycles_per_frame": 41146,
+      "first_reject": "122",
+      "final_trust": 0.0,
+      "log": "evidence/infeasible_command_agent_benchmark.log"
+    }
+  ]
+}

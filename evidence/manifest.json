@@ -1,0 +1,29 @@
+{
+  "topic": {
+    "number": "DAF26BZ01-NV008",
+    "title": "Runtime Assured Autonomy",
+    "component": "DAF / USAF",
+    "phase_i_ceiling_usd": 300000,
+    "phase_i_duration_months": 6
+  },
+  "current_build": {
+    "build_timestamp": "2026-04-22T17:48:02Z",
+    "git_hash": "unknown-git",
+    "performance_profile": "FAST_FIXED_WINDOW"
+  },
+  "evidence_paths": {
+    "scorecard": "evidence/scorecard.json",
+    "benchmark_summary": "evidence/benchmark_summary.json",
+    "trace_examples": [
+      "evidence/spoofed_trace.json",
+      "evidence/infeasible_command_trace.json",
+      "evidence/corridor_breach_trace.json"
+    ],
+    "proof_examples": [
+      "evidence/spoofed_proof.bin",
+      "evidence/infeasible_command_proof.bin",
+      "evidence/corridor_breach_proof.bin"
+    ],
+    "reference_pdf": "reference/DAF_26.BZ_R1_PH I.pdf"
+  }
+}

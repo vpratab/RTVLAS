@@ -1,0 +1,13 @@
+[package]
+name = "rtvlas_native"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[lib]
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[dependencies]
+hmac = "0.12"
+serialport = "4.6"
+sha2 = "0.10"

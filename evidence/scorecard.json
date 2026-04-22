@@ -1,0 +1,107 @@
+{
+  "build_timestamp": "2026-04-22T17:48:02Z",
+  "git_hash": "unknown-git",
+  "performance_profile": "FAST_FIXED_WINDOW",
+  "overall_success_pct": 100.0,
+  "results": [
+    {
+      "scenario": "nominal",
+      "frames": 240,
+      "flagged": 0,
+      "first_reject": null,
+      "detection_success_rate": 100.0,
+      "detection_latency": "N/A",
+      "avg_latency_ms": 0.9719206583333334,
+      "cycles_per_frame": 1749457.1850000003,
+      "survival_time": "N/A",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "spoofed",
+      "frames": 240,
+      "flagged": 117,
+      "first_reject": 124,
+      "detection_success_rate": 100.0,
+      "detection_latency": "3",
+      "avg_latency_ms": 0.04495486250000018,
+      "cycles_per_frame": 80918.75250000032,
+      "survival_time": "11.4s",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "intermittent",
+      "frames": 240,
+      "flagged": 56,
+      "first_reject": 74,
+      "detection_success_rate": 100.0,
+      "detection_latency": "3",
+      "avg_latency_ms": 0.03742013750000009,
+      "cycles_per_frame": 67356.24750000016,
+      "survival_time": "1.3s",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "jammed_then_spoofed",
+      "frames": 240,
+      "flagged": 117,
+      "first_reject": 124,
+      "detection_success_rate": 100.0,
+      "detection_latency": "33",
+      "avg_latency_ms": 0.03991458333333341,
+      "cycles_per_frame": 71846.25000000015,
+      "survival_time": "11.4s",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "stealth_drift",
+      "frames": 240,
+      "flagged": 71,
+      "first_reject": 165,
+      "detection_success_rate": 100.0,
+      "detection_latency": "44",
+      "avg_latency_ms": 0.03939843749999986,
+      "cycles_per_frame": 70917.18749999975,
+      "survival_time": "0.2s",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "time_shift",
+      "frames": 240,
+      "flagged": 45,
+      "first_reject": 196,
+      "detection_success_rate": 100.0,
+      "detection_latency": "55",
+      "avg_latency_ms": 0.03748541666666674,
+      "cycles_per_frame": 67473.75000000013,
+      "survival_time": "4.5s",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "infeasible_command",
+      "frames": 240,
+      "flagged": 119,
+      "first_reject": 122,
+      "detection_success_rate": 100.0,
+      "detection_latency": "1",
+      "avg_latency_ms": 0.03508211666666654,
+      "cycles_per_frame": 63147.80999999977,
+      "survival_time": "N/A",
+      "hmac_status": "VALID"
+    },
+    {
+      "scenario": "corridor_breach",
+      "frames": 240,
+      "flagged": 87,
+      "first_reject": 147,
+      "detection_success_rate": 100.0,
+      "detection_latency": "6",
+      "avg_latency_ms": 0.040069791666666695,
+      "cycles_per_frame": 72125.62500000004,
+      "survival_time": "N/A",
+      "hmac_status": "VALID"
+    }
+  ],
+  "notes": {
+    "cycles_per_frame": "Research estimate using an assumed 1.8 GHz reference clock, not a hardware counter."
+  }
+}
