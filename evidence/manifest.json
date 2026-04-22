@@ -7,8 +7,8 @@
     "phase_i_duration_months": 6
   },
   "current_build": {
-    "build_timestamp": "2026-04-22T17:48:02Z",
-    "git_hash": "unknown-git",
+    "build_timestamp": "2026-04-22T17:49:06Z",
+    "git_hash": "dccce36e4eda",
     "performance_profile": "FAST_FIXED_WINDOW"
   },
   "evidence_paths": {

@@ -241,8 +241,8 @@ frame=240 decision=0 trust=0.594 risk=0.406 replay=0.467 severity=0 temporal=3 r
 flagged_frames=0
 build_uuid=RTVLAS-DEV-BUILD-0001
 algorithm=HMAC-SHA256
-build_timestamp=2026-04-22T17:48:02Z
-git_hash=unknown-git
+build_timestamp=2026-04-22T17:49:06Z
+git_hash=dccce36e4eda
 performance_profile=FAST_FIXED_WINDOW
 health_mask=31
 temporal_status=3

@@ -6,27 +6,27 @@ workspace: ./native
 [2/4] Rebuilding Rust core and C++ validator...
 
 running 11 tests
-test tests::health_mask_reports_active_sensors_and_hmac ... ok
 test tests::attestation_chain_mutates_each_frame ... ok
+test tests::health_mask_reports_active_sensors_and_hmac ... ok
 test tests::infeasible_command_stream_rejects ... ok
+test tests::persistent_speed_limit_violation_rejects ... ok
 test tests::corridor_breach_is_detected ... ok
 test tests::persistent_sensor_mismatch_raises_risk ... ok
+test tests::recovery_estimate_activates_after_sustained_reject ... ok
+test tests::replay_pattern_is_scored ... ok
 test tests::temporal_breach_sets_status_bit ... ok
 test tests::single_frame_glitch_only_flags_not_rejects ... ok
 test tests::trust_score_drops_after_repeated_faults ... ok
-test tests::persistent_speed_limit_violation_rejects ... ok
-test tests::replay_pattern_is_scored ... ok
-test tests::recovery_estimate_activates_after_sustained_reject ... ok
 
 test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
 
 
 running 5 tests
 test tests::drops_packets_with_invalid_crc ... ok
-test tests::incremental_decoder_handles_split_frames ... ok
-test tests::extracts_timestamp_from_mavlink_csv_fields ... ok
 test tests::attitude_message_updates_orientation ... ok
+test tests::incremental_decoder_handles_split_frames ... ok
 test tests::parses_v2_mavlink_raw_imu_and_position ... ok
+test tests::extracts_timestamp_from_mavlink_csv_fields ... ok
 
 test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
 
@@ -41,7 +41,7 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 -- Check for working CXX compiler: /Library/Developer/CommandLineTools/usr/bin/c++ - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
--- Configuring done (0.3s)
+-- Configuring done (0.7s)
 -- Generating done (0.0s)
 -- Build files have been written to: ./native/cpp/build
 [ 20%] Building Rust core
@@ -66,20 +66,20 @@ wrote ./native/tools/corridor_breach.csv
 [4/4] Running evaluation scenarios...
 
 RTVLAS SCORECARD
-Build Timestamp     : 2026-04-22T17:48:02Z
-Git Hash            : unknown-git
+Build Timestamp     : 2026-04-22T17:49:06Z
+Git Hash            : dccce36e4eda
 Perf Profile        : FAST_FIXED_WINDOW
 Scenario Success    : 100.0%
 
 Scenario                Frames   Flagged     Success   Latency(fr)   Avg ms/fr    Cycles/fr*    Survival      HMAC
-nominal                    240         0      100.0%           N/A       0.972       1749457         N/A     VALID
-spoofed                    240       117      100.0%             3       0.045         80918       11.4s     VALID
-intermittent               240        56      100.0%             3       0.037         67356        1.3s     VALID
-jammed_then_spoofed        240       117      100.0%            33       0.040         71846       11.4s     VALID
-stealth_drift              240        71      100.0%            44       0.039         70917        0.2s     VALID
-time_shift                 240        45      100.0%            55       0.037         67473        4.5s     VALID
-infeasible_command         240       119      100.0%             1       0.035         63147         N/A     VALID
-corridor_breach            240        87      100.0%             6       0.040         72125         N/A     VALID
+nominal                    240         0      100.0%           N/A       0.869       1565014         N/A     VALID
+spoofed                    240       117      100.0%             3       0.045         81877       11.4s     VALID
+intermittent               240        56      100.0%             3       0.041         73271        1.3s     VALID
+jammed_then_spoofed        240       117      100.0%            33       0.039         69590       11.4s     VALID
+stealth_drift              240        71      100.0%            44       0.040         72052        0.2s     VALID
+time_shift                 240        45      100.0%            55       0.039         70260        4.5s     VALID
+infeasible_command         240       119      100.0%             1       0.037         66272         N/A     VALID
+corridor_breach            240        87      100.0%             6       0.040         71607         N/A     VALID
 
 * cycles/frame is a research estimate using an assumed 1.8 GHz reference clock, not a hardware counter.
 Scorecard JSON      : out/evaluation/scorecard.json

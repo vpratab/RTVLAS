@@ -7,10 +7,10 @@
     {
       "scenario": "nominal",
       "frames": 240,
-      "elapsed_ms": 179.36591600000003,
-      "ms_per_frame": 0.7473579833333335,
-      "fps": 1338.0468561262217,
-      "cycles_per_frame": 1345244,
+      "elapsed_ms": 179.462125,
+      "ms_per_frame": 0.7477588541666667,
+      "fps": 1337.3295340172754,
+      "cycles_per_frame": 1345965,
       "first_reject": "none",
       "final_trust": 0.594,
       "log": "evidence/nominal_agent_benchmark.log"
@@ -18,10 +18,10 @@
     {
       "scenario": "spoofed",
       "frames": 240,
-      "elapsed_ms": 6.408708999999985,
-      "ms_per_frame": 0.026702954166666605,
-      "fps": 37449.04004847163,
-      "cycles_per_frame": 48065,
+      "elapsed_ms": 4.979375000000008,
+      "ms_per_frame": 0.020747395833333366,
+      "fps": 48198.82013304875,
+      "cycles_per_frame": 37345,
       "first_reject": "124",
       "final_trust": 0.0,
       "log": "evidence/spoofed_agent_benchmark.log"
@@ -29,10 +29,10 @@
     {
       "scenario": "time_shift",
       "frames": 240,
-      "elapsed_ms": 6.074166999999991,
-      "ms_per_frame": 0.02530902916666663,
-      "fps": 39511.59064279931,
-      "cycles_per_frame": 45556,
+      "elapsed_ms": 5.150125000000005,
+      "ms_per_frame": 0.02145885416666669,
+      "fps": 46600.810659935385,
+      "cycles_per_frame": 38625,
       "first_reject": "197",
       "final_trust": 0.274,
       "log": "evidence/time_shift_agent_benchmark.log"
@@ -40,10 +40,10 @@
     {
       "scenario": "infeasible_command",
       "frames": 240,
-      "elapsed_ms": 5.486249999999998,
-      "ms_per_frame": 0.022859374999999994,
-      "fps": 43745.72795625428,
-      "cycles_per_frame": 41146,
+      "elapsed_ms": 5.113041000000012,
+      "ms_per_frame": 0.02130433750000005,
+      "fps": 46938.79826115211,
+      "cycles_per_frame": 38347,
       "first_reject": "122",
       "final_trust": 0.0,
       "log": "evidence/infeasible_command_agent_benchmark.log"
